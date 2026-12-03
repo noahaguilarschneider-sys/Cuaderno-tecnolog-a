@@ -7,8 +7,8 @@ https://6ameofisica.blogspot.com/2016/04/codigo-de-colores_17.html
 </p>
 El primer color que tenga, será la primera cifra del número, el segundo también y el tercero el número de ceros que lleva después.La última línea puede ser de color bronce, plata u oro y nos enseña el rango de error que puede tener.
 En mi caso, mi resistencia fue esta:
-
-<p align="center">"Imagen bajo licencia CC BY 4.0"
+<p align="center"><img width="1174" height="400" alt="image" src="https://github.com/user-attachments/assets/8738fa4d-0a04-4629-bb28-777010147b68" />
+"Imagen bajo licencia CC BY 4.0"
 https://pfnicholls.com/Electronics/resistor_codes.html
 </p>
 Así que lo que hice fue ir mirando que valor tenia cada número, y me salió que:
