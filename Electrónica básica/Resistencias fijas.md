@@ -6,7 +6,7 @@ Para calcularla, hay que fijarse en esta tabla y mirar que colores tiene tu resi
 "Imagen bajo licencia CC BY 4.0" 
 https://6ameofisica.blogspot.com/2016/04/codigo-de-colores_17.html
 </p>
-El primer color que tenga, será la primera cifra del número, el segundo será la segunda cifra y el tercero por que número se multiplica.La última línea puede ser de color rojo, plata u oro y nos enseña el rango de error que puede tener.
+El primer color que tenga, será la primera cifra del número, el segundo será la segunda cifra y el tercero por qué número se multiplica.La última línea puede ser de color rojo, plata u oro y nos enseña el rango de error que puede tener.
 
 En mi caso, mi resistencia fue esta:
 <p align="center"><img width="1174" height="400" alt="image" src="https://github.com/user-attachments/assets/8738fa4d-0a04-4629-bb28-777010147b68" />
