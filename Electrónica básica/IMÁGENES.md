@@ -11,7 +11,7 @@
 
 # Diodods
 
-# LED's
+# LED
 
 # Transistores
 
