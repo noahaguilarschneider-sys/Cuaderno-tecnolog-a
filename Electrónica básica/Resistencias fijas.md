@@ -1,3 +1,17 @@
+# ¿Para qué sirven?
+Las resistencias fijas son componentes electrónicos que sirven para limitar y controlar el paso de la corriente eléctrica en un circuito. También se utilizan para reducir el voltaje, proteger otros componentes y conseguir que los dispositivos electrónicos funcionen correctamente. 
+
+# Funcionamiento interno
+En su interior contienen un material resistivo que se opone al paso de los electrones, dificultando la circulación de la corriente eléctrica. Al atravesar este material, parte de la energía eléctrica se transforma en calor. Su valor de resistencia es constante y se mide en ohmios (Ω). Para identificarlo, normalmente se utilizan unas bandas de colores que indican su valor.
+
+# Símbolo eléctrico/Imagen real
+
+# Aplicaciones de uso
+Las resistencias fijas se utilizan en una gran variedad de dispositivos electrónicos, como ordenadores, televisores, radios, cargadores y electrodomésticos. También se emplean en circuitos de iluminación LED para controlar la corriente, en fuentes de alimentación para regular el voltaje y en circuitos electrónicos para proteger componentes sensibles. 
+
+# Variedades
+Existen diferentes tipos de resistencias fijas según el material con el que están fabricadas. Las resistencias de carbón son económicas y se utilizan en circuitos sencillos; las de película metálica ofrecen mayor precisión y estabilidad; las bobinadas están fabricadas con un hilo metálico enrollado y soportan potencias elevadas; y las SMD son de tamaño muy reducido y se instalan directamente sobre la superficie de las placas electrónicas.
+
 # Práctica
 En esta práctica, el profesor nos dio a cada alumno una resistencia fija para que calculáramos su resistencia en ohmios. 
 
