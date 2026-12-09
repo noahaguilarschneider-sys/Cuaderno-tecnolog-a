@@ -14,11 +14,11 @@
 
 <p align="center"><img width="1463" height="1094" alt="image" src="https://github.com/user-attachments/assets/cb55c9f5-7f75-4727-af4d-aee25c94718b" />
 
-  "https://pfnicholls.com/Electronics/resistor_codes.html"
+<p align="center">"https://pfnicholls.com/Electronics/resistor_codes.html"
 
   <p align="center"><img width="1174" height="400" alt="image" src="https://github.com/user-attachments/assets/8738fa4d-0a04-4629-bb28-777010147b68" />
     
-"https://6ameofisica.blogspot.com/2016/04/codigo-de-colores_17.html"
+<p align="center">"https://6ameofisica.blogspot.com/2016/04/codigo-de-colores_17.html"
 </p>
 
 # Resistencias variables
