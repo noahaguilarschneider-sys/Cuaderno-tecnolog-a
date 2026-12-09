@@ -149,3 +149,9 @@ https://mail.google.com/mail/u/0/?ui=2&ik=9a36295bcf&attid=0.5&permmsgid=msg-f:1
 
 <p align="center">"Imagen de Noah"
 </p>
+
+<p align="center"><img width="609" height="778" alt="image" src="https://github.com/user-attachments/assets/19e89f03-7c5f-4598-8dbc-7a57f45c6e3e" />
+</p>
+
+<p align="center">"Imagen de Noah"
+</p>
