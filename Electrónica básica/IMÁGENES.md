@@ -102,7 +102,9 @@ https://mail.google.com/mail/u/0/?ui=2&ik=9a36295bcf&attid=0.5&permmsgid=msg-f:1
 </p>
 
 # Transistores
-[![](https://img.youtube.com/vi/dIV5l9cx_ck/0.jpg)](https://www.youtube.com/watch?v=dIV5l9cx_ck)
+<p align="center">[![](https://img.youtube.com/vi/dIV5l9cx_ck/0.jpg)](https://www.youtube.com/watch?v=dIV5l9cx_ck)
+</p>
+
 <p align="center">"https://www.youtube.com/watch?v=dIV5l9cx_ck&authuser=0"
 
 <p align="center">
@@ -123,7 +125,9 @@ https://mail.google.com/mail/u/0/?ui=2&ik=9a36295bcf&attid=0.5&permmsgid=msg-f:1
 </p>
 
 # Relés
-[![](https://img.youtube.com/vi/1WHNFN7WRcQ/0.jpg)](https://www.youtube.com/watch?v=1WHNFN7WRcQ)
+<p align="center">[![](https://img.youtube.com/vi/1WHNFN7WRcQ/0.jpg)](https://www.youtube.com/watch?v=1WHNFN7WRcQ)
+</p>
+  
 <p align="center">"https://www.youtube.com/watch?v=1WHNFN7WRcQ&authuser=0"
 
 <p align="center">
