@@ -16,5 +16,15 @@ Uso del sistema binario: en la electrónica digital, toda la información se rep
 Mayor resistencia al ruido: una de las principales ventajas de la electrónica digital frente a la analógica es su resistencia a las interferencias y al ruido eléctrico. Como las señales digitales solo tienen dos estados bien definidos, es menos probable que se produzcan errores debido a fluctuaciones o distorsiones en la señal.
 Capacidad de almacenamiento y procesamiento de datos: la electrónica digital permite almacenar y manipular grandes volúmenes de información mediante memorias digitales y procesadores. Esto ha hecho posible la creación de ordenadores, teléfonos inteligentes y otros dispositivos que pueden ejecutar tareas complejas con rapidez y eficiencia.
 Facilidad de programación y automatización: los circuitos digitales pueden ser programados para realizar funciones específicas mediante software. Esto permite la automatización de procesos en distintos ámbitos, como la industria, la medicina y las telecomunicaciones, facilitando el desarrollo de sistemas inteligentes y controlados por microprocesadores.
-Integración en circuitos complejos: gracias a los avances en la miniaturización de componentes, los circuitos digitales pueden integrarse en chips cada vez más pequeños y potentes. La electrónica digital ha permitido el desarrollo de la nanotecnología y los microprocesadores de alto rendimiento, lo que ha impulsado la evolución de la informática y la electrónica de consumo.
 En definitiva, la electrónica digital ha cambiado por completo nuestra forma de interactuar con la tecnología. Su precisión, eficiencia y capacidad de procesamiento han permitido avances revolucionarios en múltiples sectores. A medida que la tecnología sigue evolucionando, la electrónica digital seguirá desempeñando un papel clave en el desarrollo de nuevos dispositivos y sistemas inteligentes. Y en el caso de que te interese mucho este tema, es posible que quieras echarle un vistazo al Doble Máster en Automatización y Mantenimiento Industrial de SEAS. ¡Infórmate sin compromiso!
+
+## Preuntas
+1. ¿Qué es la electrónica digital?
+2. ¿En qué se basa el funcionamiento de la electrónica digital?
+3. ¿Qué ventajas nos ofrece la electrónica digital?
+4. ¿Por qué no le afecta el ruido eléctrico? ¿Puede originar ruido eléctrico? ¿Qué problemas origina esto?
+5. Pensando en nuestro día a día, ¿dónde crees que se estás usando la electrónica digital?
+
+## Respuestas
+
+
